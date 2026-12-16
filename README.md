@@ -6,6 +6,10 @@ The sample use case is a fictional library help desk. You can ask for the openin
 
 The whole app runs offline with a fake speech-to-text provider and a rule-based stand-in for the model. Real providers (Google Cloud Speech-to-Text and Gemini) are included but were not run live. See "What was not tested".
 
+![The page after three typed turns with the offline providers: opening hours, a list of loans, and a reservation waiting for confirmation](docs/screenshot.png)
+
+The page after three turns with the offline providers. The reservation waits for Confirm, because the tool layer will not change anything without it.
+
 ## One turn
 
 ```
