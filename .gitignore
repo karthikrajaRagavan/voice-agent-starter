@@ -1,0 +1,21 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Secrets and local settings
+.env
+.env.*
+
+# Recorded audio
+*.webm
+*.wav
+*.ogg
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/

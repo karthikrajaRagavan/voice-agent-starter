@@ -1,0 +1,80 @@
+:root {
+  color-scheme: light dark;
+  --accent: #1f5fbf;
+  --danger: #b3261e;
+  --border: #8a8f98;
+}
+
+body {
+  margin: 0;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.1rem; }
+
+#log {
+  list-style: none;
+  margin: 0;
+  padding: 0.75rem;
+  min-height: 8rem;
+  max-height: 24rem;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+#log li { margin-bottom: 0.5rem; white-space: pre-wrap; }
+#log .who { font-weight: 600; margin-right: 0.5rem; }
+#log .tool { font-size: 0.875rem; opacity: 0.8; }
+
+#error {
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--danger);
+  border-radius: 0.5rem;
+}
+
+button {
+  font: inherit;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--accent);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+#talk {
+  width: 100%;
+  padding: 1.25rem;
+  font-size: 1.125rem;
+  touch-action: none;
+  user-select: none;
+}
+
+#talk[aria-pressed="true"] { background: var(--accent); color: #fff; }
+
+#confirm { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+#confirm[hidden] { display: none; }
+
+#talk-help { font-size: 0.875rem; }
+
+form label { display: block; margin: 1rem 0 0.25rem; }
+.row { display: flex; gap: 0.5rem; }
+
+input {
+  flex: 1;
+  font: inherit;
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}

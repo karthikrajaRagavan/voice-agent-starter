@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Library help desk voice agent</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Library help desk</h1>
+    <p>Hold the button and ask about opening hours, your loans, renewing a loan or reserving a book. The reply appears as text.</p>
+
+    <section aria-labelledby="conversation-heading">
+      <h2 id="conversation-heading">Conversation</h2>
+      <ol id="log" role="log" aria-labelledby="conversation-heading"></ol>
+    </section>
+
+    <p id="status" role="status">Ready.</p>
+    <p id="error" role="alert" hidden></p>
+
+    <div id="confirm" role="group" aria-label="Confirm the proposed change" hidden>
+      <button id="confirm-yes" type="button">Confirm</button>
+      <button id="confirm-no" type="button">Cancel</button>
+    </div>
+
+    <button id="talk" type="button" aria-pressed="false" aria-describedby="talk-help">Hold to talk</button>
+    <p id="talk-help">Press and hold with the mouse or a finger, or hold Space or Enter while the button has focus. Release to send.</p>
+
+    <form id="text-form">
+      <label for="text-input">Or type your question</label>
+      <div class="row">
+        <input id="text-input" name="text" type="text" autocomplete="off" required>
+        <button type="submit">Send</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
